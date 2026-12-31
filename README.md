@@ -1,19 +1,19 @@
 # MNIST Number Prediction: Perceptron, ANN, and CNN
 
-This project explores handwritten-digit recognition with three neural-network approaches: a single-layer Perceptron, a dense artificial neural network (ANN), and a convolutional neural network (CNN). The notebook trains and evaluates the models on MNIST; a standalone browser GUI lets you try digit predictions and compare the models.
+This project explores handwritten-digit recognition with three neural-network approaches: a single-layer Perceptron, a dense artificial neural network (ANN), and a convolutional neural network (CNN). The Colab notebook trains and evaluates the models on MNIST; a standalone browser GUI lets you try digit predictions and compare the models.
 
 ## Google Colab workflow
 
-> **The main training and analysis workflow is designed for Google Colab.** The notebook mounts Google Drive and reads the MNIST CSV archives from `MyDrive/CNN_Project`.
+> **Google Colab is the notebook environment for this project; no Jupyter setup is needed.** Open the provided `.ipynb` file in Colab. It mounts Google Drive and reads the MNIST CSV archives from `MyDrive/CNN_Project`.
 
 1. Open [Google Colab](https://colab.research.google.com/) and upload `number_Predicit_Project.ipynb` using **File → Upload notebook**.
 2. In Google Drive, create a folder named `CNN_Project` in **My Drive**.
 3. Put these two archives in that folder, keeping their filenames unchanged:
    - `mnist_train.csv .zip`
    - `mnist_test.csv .zip`
-4. Run the notebook cells from top to bottom and approve the Google Drive mount prompt.
+4. Run the Colab cells from top to bottom and approve the Google Drive mount prompt.
 
-The notebook reads the CSV files from inside those ZIP archives, preprocesses the 28×28 images, trains all three models, and includes accuracy plots, prediction examples, and a CNN confusion matrix.
+The Colab notebook reads the CSV files from inside those ZIP archives, preprocesses the 28×28 images, trains all three models, and includes accuracy plots, prediction examples, and a CNN confusion matrix.
 
 ## Browser GUI
 
@@ -34,7 +34,7 @@ The browser models and weights are bundled in [`gui/models.js`](gui/models.js). 
 
 ## Project files
 
-- `number_Predicit_Project.ipynb` — Google Colab-compatible training and analysis notebook.
+- `number_Predicit_Project.ipynb` — Google Colab training and analysis file; open it in Colab.
 - `mnist_train.csv .zip`, `mnist_test.csv .zip` — MNIST training and test data archives.
 - `gui/` — Standalone browser app, model exports, and optional retraining script.
 - `Unseen_Data_Confused_Model/` — Example digit images for testing model predictions.
